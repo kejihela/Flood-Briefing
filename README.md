@@ -67,7 +67,7 @@ LLM access for the RAG generator (choose one):
 
 | Backend | How to enable | Notes |
 |---|---|---|
-| `anthropic` (default) | `export ANTHROPIC_API_KEY=...` | model `claude-opus-5-5` (override with `--model` or `FLOODBRIEF_MODEL`); JSON-schema output; server-side refusal fallback enabled |
+| `anthropic` (default) | `export ANTHROPIC_API_KEY=....` | model `claude-opus-5-5` (override with `--model` or `FLOODBRIEF_MODEL`); JSON-schema output; server-side refusal fallback enabled |
 | `ollama` | run [Ollama](https://ollama.com) locally, `ollama pull llama3.1:8b` | the proposal's cost-free open-weight alternative. The app selects it automatically when the server is running and lists the installed models. On the lab machine it is installed without sudo in `~/.local/ollama`: start it with `~/.local/ollama/bin/ollama serve &` |
 | `extractive` | nothing | **no LLM**: copies retrieved record texts. For offline demos of the UI only, not the system under test |
 
